@@ -16,7 +16,7 @@ dependencies = [
   "PyYAML>=6.0",
   "typer>=0.27.2",
   "click>=8.5.0",
-  "httpx>=0.24.0",
+  "httpx>=0.29.0",
   "dataclass-wizard (>=1.0.0,<2.0.0)",
   "cattrs>=26.2.0",
   "urllib3 (>=2.6.0,<3.0.0)",
@@ -79,7 +79,7 @@ dev = [
   "pip-audit>=2.7.0",
   "bandit[toml]>=1.7.0",
   "types-pyyaml>=6.0.12.20260906",
-  "httpx>=0.24.0",
+  "httpx>=0.29.0",
   "dataclass-wizard>=1.0.0",
 ]
 
